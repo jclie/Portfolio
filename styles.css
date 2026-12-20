@@ -1594,3 +1594,51 @@ h2 em {
   font-size: 1.4rem;
   transform: rotate(-18deg);
 }
+/* Restore colorful, slightly crooked GitHub cards */
+
+.repository-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.repository-card:nth-child(4n + 1) {
+  background: var(--pink);
+  transform: rotate(-1.5deg);
+}
+
+.repository-card:nth-child(4n + 2) {
+  background: var(--blue);
+  transform: rotate(1.2deg);
+}
+
+.repository-card:nth-child(4n + 3) {
+  background: var(--yellow);
+  transform: rotate(-0.8deg);
+}
+
+.repository-card:nth-child(4n + 4) {
+  background: var(--paper-dark);
+  transform: rotate(1.7deg);
+}
+
+.repository-card:hover {
+  z-index: 2;
+  box-shadow: 5px 6px 0 rgba(40, 40, 40, 0.18);
+  transform: translateY(-5px) rotate(0deg);
+}
+.repository-card > p {
+  color: var(--ink);
+}
+
+.repository-card .language-label,
+.repository-card .repo-type {
+  color: var(--ink);
+}
+
+.repository-card .language-dot {
+  background: var(--ink);
+}
+
+.repository-card h3,
+.repository-card a {
+  color: var(--ink);
+}
